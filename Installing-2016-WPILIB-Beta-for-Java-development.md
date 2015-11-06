@@ -1,6 +1,6 @@
-## WPILIB for java requirements
+## Requirements
 
-Installing the 2016 Beta version of WPILIB is very simple. To begin developing for FRC Java, start by installing the following:
+In order to get started with WPILIB 2016 Beta, you will need the following installed.
 
 - Java [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) 
     - Make sure you [add Java to your system's path](http://stackoverflow.com/a/6521412)
