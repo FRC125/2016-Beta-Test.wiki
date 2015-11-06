@@ -1,6 +1,6 @@
 ## Requirements
 
-In order to get started with WPILIB 2016 Beta, you will need the following installed.
+In order to get started with WPILIB 2016 Beta, you will need the following installed
 
 - Java [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) 
     - Make sure you [add Java to your system's path](http://stackoverflow.com/a/6521412)
@@ -9,7 +9,7 @@ In order to get started with WPILIB 2016 Beta, you will need the following insta
 
 ## Installing WPILIB Beta 2016
 
-Installing the WPILIB plugin is very easy to do. To install the plugin:
+Installing the WPILIB plugin is very easy to do. To install the plugin [Takes about 5 minutes to install]:
 
 1. Inside Eclipse, go to Help -> Install New Software
 
